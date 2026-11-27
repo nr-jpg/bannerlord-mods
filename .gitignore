@@ -1,0 +1,4 @@
+.vs
+obj/
+GrindTweaks/bin/Debug/
+*.pdb
