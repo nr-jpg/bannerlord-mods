@@ -60,6 +60,8 @@ Mount & Blade II Bannerlord\
                 └── GrindTweaks\         <-- Staged mod build
 ```
 
+Additionally, after build a custom step in the project copies over the files to the Bannerlord Modules folder. After build one can directly run the game to test the changes made.
+
 1. Clone this repo directly as `ModulesDev` inside your Bannerlord root directory (`Mount & Blade II Bannerlord\ModulesDev`).
 2. Open `ModulesDev\Modules.sln` in **Visual Studio 2026** and build (`Ctrl + Shift + B`).
 3. Building stages the mod structure (`SubModule.xml` + `bin\Win64_Shipping_Client\GrindTweaks.dll`) into `GrindTweaks\bin\<Configuration>\GrindTweaks\` and copies it automatically into `Mount & Blade II Bannerlord\Modules\GrindTweaks\`.
