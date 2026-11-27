@@ -2,6 +2,8 @@
 
 Mount & Blade II: Bannerlord modding.
 
+Built and tested against game version: v1.5.7
+
 ## What GrindTweaks Does
 
 The goal is to reduce the grind and speed up the game progression for faster playthroughs. Additional QOL changes are added for extra fun, full list below.
